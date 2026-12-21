@@ -1,0 +1,22 @@
+
+# build output
+target/
+build/
+out/
+bin/
+*.class
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.metadata/
+.vscode/
+nbproject/
+# OS
+.DS_Store
+Thumbs.db
+# secrets and logs
+.env
+*.log
